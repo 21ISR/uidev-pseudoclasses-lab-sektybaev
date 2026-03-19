@@ -6,3 +6,43 @@ body {
     gap: 20px;
     margin-top: 50px;
 }
+
+button { background: #3498db; }
+button:hover  { background: #2980b9; }  
+button:active { background: #1c5985; }
+
+input { border: 1px solid #ccc; }
+input:focus { border-color: #3498db; outline: none; }
+
+input:disabled {
+  background: #f0f0f0;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+a:link    { color: #0bdb16; }   
+a:visited { color: #0576d3; }      
+
+
+input[type="checkbox"] { accent-color: #083b55; }
+
+
+input[type="checkbox"]:checked + label {
+  color: #42db34;
+  font-weight: bold;
+}
+
+.list li:nth-child(odd){
+    background-color: #7c0368;
+}
+.list li:nth-child(even){
+    background-color: blue;
+}
+
+a:link{
+    color: #3498db;
+}
+
+a:visited{
+    color: #0bdb11;
+}
